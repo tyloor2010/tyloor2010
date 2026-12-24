@@ -44,9 +44,10 @@
 
 ---
 
-### 🚀 Featured Project: VisionTrack AI
+### 🚀 Featured Project: [VisionTrack AI](https://visiontrackai.site)
 A practical, layered system designed for real-time AI engineering and computer vision. I treat the stack as a connected system—focusing on clear boundaries between hosting, data, identity, storage, security, and observability.
 
+🔗 **Live Demo:** [visiontrackai.site](https://visiontrackai.site)
 ---
 
 ### ⚔️ Focus Areas
