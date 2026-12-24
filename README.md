@@ -31,6 +31,7 @@
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 ![PostHog](https://img.shields.io/badge/PostHog-F9BD2B?style=for-the-badge&logo=posthog&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![GitHub Desktop](https://img.shields.io/badge/GitHub%20Desktop-8957E5?style=for-the-badge&logo=github&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
@@ -48,6 +49,7 @@
 A practical, layered system designed for real-time AI engineering and computer vision. I treat the stack as a connected system—focusing on clear boundaries between hosting, data, identity, storage, security, and observability.
 
 🔗 **Live Demo:** [visiontrackai.site](https://visiontrackai.site)
+
 ---
 
 ### ⚔️ Focus Areas
