@@ -1,7 +1,7 @@
 ### Hi 👋, I'm Mohamed Nasser
 
-- 📫 Email me at **[moonasser.official@gmail.com](mailto:moonasser.official@gmail.com)** for collaboration, projects, or anything else 😊
-- 🌐 Portfolio: **[moonasser.site](https://moonasser.site)**
+- 📫 Email me at [**moonasser.official@gmail.com**](mailto:moonasser.official@gmail.com) for collaboration, projects, or anything else 😊
+- 🌐 Portfolio: [**moonasser.site**](https://moonasser.site)
 - 🔭 I’m currently working on: **VisionTrack AI**
 - 🌱 I’m currently focusing on: **AI Engineering**
 - 💼 I'm Open To Work
@@ -12,6 +12,7 @@
 ### 💻 Tech Stack:
 
 #### Infrastructure & Application
+
 ![Spaceship](https://img.shields.io/badge/Spaceship-000000?style=for-the-badge&logo=spaceship&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 ![AWS Amplify](https://img.shields.io/badge/AWS%20Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
@@ -21,6 +22,7 @@
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
 #### Data, Identity & Security
+
 ![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Better Auth](https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge&logo=auth0&logoColor=white)
 ![Google OAuth 2.0](https://img.shields.io/badge/Google%20OAuth%202.0-4285F4?style=for-the-badge&logo=google&logoColor=white)
@@ -28,6 +30,7 @@
 ![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
 
 #### Observability, Source Control & AI Tools
+
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 ![PostHog](https://img.shields.io/badge/PostHog-F9BD2B?style=for-the-badge&logo=posthog&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -46,6 +49,7 @@
 ---
 
 ### 🚀 Featured Project: [VisionTrack AI](https://visiontrackai.site)
+
 A practical, layered system designed for real-time AI engineering and computer vision. I treat the stack as a connected system—focusing on clear boundaries between hosting, data, identity, storage, security, and observability.
 
 🔗 **Live Demo:** [visiontrackai.site](https://visiontrackai.site)
@@ -53,6 +57,7 @@ A practical, layered system designed for real-time AI engineering and computer v
 ---
 
 ### ⚔️ Focus Areas
+
 `AI Engineering` `System Architecture` `Full-Stack Infrastructure` `Observability` `Edge Security`
 
 ---
